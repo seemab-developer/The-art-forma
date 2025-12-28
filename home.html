@@ -1,0 +1,752 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>The Art Forma</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/waiting-summer" rel="stylesheet">
+    <link href="https://fonts.cdnfonts.com/css/elora" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">The Art Forma</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="home.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Me</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#resume">Skills</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#work-samples">Work Samples</a>
+                    </li>
+                </ul>
+                <!-- Move the Back button inside collapse so it appears in the mobile menu -->
+                <a href="index.html" class="btn btn-primary btn-back ms-lg-3 mt-2 mt-lg-0"
+                    aria-label="Back to Home"><span class="back-icon"><i class="fa-solid fa-angle-left"
+                            aria-hidden="true"></i></span>Back</a>
+            </div>
+        </div>
+
+    </nav>
+
+    <!-- here content of home.html would go -->
+
+    <header>
+        <div class="header-content reveal" data-reveal-delay="80">
+            <h1>Welcome to My Portfolio</h1>
+            <p>Explore my work and get to know me better.</p>
+        </div>
+        <div class="header-style">
+            <span class="accent-shape" aria-hidden="true"></span>
+            <div class="portrait-wrap reveal" data-reveal-delay="140" aria-hidden="false">
+                <!-- Replace the src with your image file, e.g., img/your-photo.jpg -->
+                <img src="img/Hailuo_Image_enhance pixel and remove backg_461257986066980866 (1).png" alt="Your photo"
+                    class="portrait">
+            </div>
+
+            <div class="decor">
+                <div class="shape sphere" aria-hidden="true"></div>
+                <div class="shape cube" aria-hidden="true"></div>
+                <div class="shape ring" aria-hidden="true"></div>
+
+                <!-- Inline SVG leaf (scales cleanly and is easy to style/animate) -->
+                <svg class="leaf" viewBox="0 0 64 64" aria-hidden="true" focusable="false" role="img">
+                    <defs>
+                        <linearGradient id="g1" x1="0" x2="1" y1="0" y2="1">
+                            <stop offset="0%" stop-color="#bde9b1" />
+                            <stop offset="100%" stop-color="#5aa061" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M4,32 C18,10 46,6 60,20 C46,50 14,54 4,32 Z" fill="url(#g1)" />
+                    <path d="M18 26 C30 20 44 22 52 30" stroke="#3d8b4e" stroke-width="2" fill="none" opacity="0.6" />
+                </svg>
+            </div>
+        </div>
+
+    </header>
+
+    <!-- About layout with left sidebar and main area (matches attached layout) -->
+    <section id="about" class="about-layout py-5">
+        <div class="container-fluid px-0">
+            <div class="row g-0">
+                <!-- Sidebar (vertical gold bar) -->
+                <aside class="col-lg-1 about-sidebar d-flex flex-column align-items-center text-center py-4">
+                    <div class="sidebar-top">
+                    </div>
+                    <nav class="sidebar-nav mt-4 d-flex flex-column gap-3 justify-content-center align-items-center">
+                        <a href="#">HOME</a>
+                        <a href="#about" class="active">ABOUT ME</a>
+                        <a href="#resume">Skills</a>
+                        <a href="#portfolio">Work Samples</a>
+                    </nav>
+                </aside>
+
+                <!-- Main content area -->
+                <main class="col-lg-11 about-main p-4">
+                    <div class="about-head mb-4">
+                        <div class="about-label">ABOUT ME</div>
+                    </div>
+
+                    <div class="row align-items-start">
+                        <div class="col-md-12">
+                            <h3 class="intro-heading">I'm <span class="name">M. Seemab Hyder</span>, <span
+                                    class="muted">Graphic Designer</span></h3>
+                            <p class="about-lead">I’m a professional graphic designer based in Pakistan. I specialize in
+                                eye-catching posters, banners, flyers, car graphics, and promotional materials. I create
+                                cohesive design systems—color palettes, typography hierarchies, and reusable
+                                templates—for print and digital to make brands stand out.</p>
+
+                            <div class="stats-grid mt-4">
+                                <div class="stat-box">
+                                    <div class="stat-num">2+</div>
+                                    <div class="stat-desc">Years Experience</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="stat-num">70+</div>
+                                    <div class="stat-desc">Projects Done</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="stat-num">50+</div>
+                                    <div class="stat-desc">Happy Clients</div>
+                                </div>
+                                <div class="stat-box">
+                                    <div class="stat-num">1K</div>
+                                    <div class="stat-desc">Followers</div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </main>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- skills-section -->
+
+    <section class="skills-section py-5" id="resume">
+        <div class="container   text-center mb-5">
+            <h2>Skills</h2>
+
+            <div class="box1 d-flex justify-content-center flex-wrap gap-4 mt-4">
+                <div class="card" style="width: 20rem;">
+                    <div class="card-body">
+                        <img src="img/images2.png" alt="Canva Logo">
+                        <h5 class="card-title">Canva</h5>
+                        <p class="card-text">Using Canva, I design engaging digital and print materials such as social
+                            media creatives, presentations, posters, flyers, brochures, resumes, and marketing content.
+                            Canva allows me to work efficiently while producing clean and modern designs, making it
+                            ideal for projects that require quick turnaround times without compromising visual quality.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 20rem;">
+                    <div class="card-body">
+                        <img src="img/adobe-illustrator-icon-design-in-free-vector.png" alt=" Adobe Illustrator Logo">
+                        <h5 class="card-title">Adobe Illustrator</h5>
+                        <p class="card-text">With Adobe Illustrator, I create high-quality vector designs that are
+                            professional, scalable, and original. This includes logo design, brand identity elements,
+                            icons, illustrations, business cards, and other print-ready graphics. Illustrator enables me
+                            to pay close attention to detail and precision understanding color theory, layout, and
+                            composition to deliver designs that meet professional and commercial standards.</p>
+                    </div>
+                </div>
+
+                <div class="card" style="width: 20rem;">
+                    <div class="card-body">
+                        <img src="img/images.png" alt=" Microsoft Office Logo">
+                        <h5 class="card-title">Microsoft Office</h5>
+                        <p class="card-text">Using Microsoft Office applications such as Word and PowerPoint, I enhance
+                            the visual presentation of business and academic documents. I design well-formatted
+                            documents, professional presentations, and visually structured content that improves
+                            readability and communication. My goal is to make information easy to understand while
+                            maintaining a polished and professional appearance.</p>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+
+    <!-- Work Samples Section  -->
+
+    <section class="work-sample-section py-5 " id="work-samples">
+        <div class="container px-4">
+            <h2 class="ws-title text-center mb-4 reveal" data-reveal-delay="40">Work Samples</h2>
+            <div id="carouselExampleIndicators" class="carousel slide d-none d-lg-block" data-bs-ride="true">
+                <!-- Pill-style button indicators (desktop-friendly) -->
+                <div class="carousel-indicators d-flex justify-content-center gap-2 py-3">
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0"
+                        class="btn btn-sm btn-outline-secondary active" aria-current="true"
+                        aria-label="Slide 1">1</button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                        class="btn btn-sm btn-outline-secondary" aria-label="Slide 2">2</button>
+                    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                        class="btn btn-sm btn-outline-secondary" aria-label="Slide 3">3</button>
+                </div>
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+
+                        <div class="work-sample-grid d-flex gap-4" data-reveal-delay="60">
+
+                            <article class="sample-card" data-reveal-delay="0">
+                                <div class="sample-media" style="background-image:url('img/deep.png');" role="img"
+                                    aria-label="Sample 1"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Featured Project</div>
+                                        <h3 class="sample-title">Bold Poster Campaign</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">A large-format poster and banner campaign using vibrant
+                                            color and
+                                            bold typography to boost event visibility and brand recognition.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject1">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="sample-card" data-reveal-delay="120">
+                                <div class="sample-media" style="background-image:url('img/SKINCARE\ \(3\).png');"
+                                    role="img" aria-label="Sample 2"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Branding</div>
+                                        <h3 class="sample-title">Local Business Identity</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">Full brand identity system including logos, stationery,
+                                            and print
+                                            templates for consistent visual presence.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject2">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="sample-card" data-reveal-delay="240">
+                                <div class="sample-media" style="background-image:url('img/MENU.png');" role="img"
+                                    aria-label="Sample 3"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Catalog</div>
+                                        <h3 class="sample-title">Product Catalog</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">Product photography, layout and print-ready catalogs
+                                            designed to
+                                            improve readability and conversions.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject3">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+
+
+
+                    </div>
+                    <div class="carousel-item">
+                        <div class="work-sample-grid d-flex gap-4" data-reveal-delay="60">
+
+                            <article class="sample-card" data-reveal-delay="0">
+                                <div class="sample-media" style="background-image:url('img/PORSCHE.png');" role="img"
+                                    aria-label="Sample 1"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Featured Project</div>
+                                        <h3 class="sample-title">PORSCHE 911 POSTER</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">A large-format poster and banner campaign using vibrant
+                                            color and
+                                            bold typography to boost event visibility and brand recognition.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject4">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            
+                            <article class="sample-card" data-reveal-delay="240">
+                                <div class="sample-media"
+                                    style="background-image:url('img/Drift.png');"
+                                    role="img" aria-label="Sample 3"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Catalog</div>
+                                        <h3 class="sample-title">CREATING A CAFE VOUCHER</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">Product photography, layout and print-ready catalogs
+                                            designed to
+                                            improve readability and conversions.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject5">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+
+
+                            <article class="sample-card" data-reveal-delay="240">
+                                <div class="sample-media"
+                                    style="background-image:url('img/Peach\ and\ Brown\ Modern\ Business\ eBook\ Document.png');"
+                                    role="img" aria-label="Sample 3"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Catalog</div>
+                                        <h3 class="sample-title">YOUR MODERN,<br> E-BOOK TEMPLATE</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">Product photography, layout and print-ready catalogs
+                                            designed to
+                                            improve readability and conversions.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject6">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+
+                    </div>
+                    <div class="carousel-item">
+
+                        <div class="work-sample-grid d-flex gap-4" data-reveal-delay="60">
+
+                            <article class="sample-card" data-reveal-delay="0">
+                                <div class="sample-media" style="background-image:url('img/SKINCARE\ \(4\).png');"
+                                    role="img" aria-label="Sample 1"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Featured Project</div>
+                                        <h3 class="sample-title">FOOTWEAR POSTER</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">A large-format poster and banner campaign using vibrant
+                                            color and
+                                            bold typography to boost event visibility and brand recognition.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject7">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+                            <article class="sample-card" data-reveal-delay="120">
+                                <div class="sample-media"
+                                    style="background-image:url('img/Purple\ and\ Black\ Modern\ Graphic\ Designer\ Logo.png');"
+                                    role="img" aria-label="Sample 2"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Branding</div>
+                                        <h3 class="sample-title">My Official logo</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">Full brand identity system including logos, stationery,
+                                            and print
+                                            templates for consistent visual presence.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject8">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                            <article class="sample-card" data-reveal-delay="240">
+                                <div class="sample-media"
+                                    style="background-image:url('img/stabia-skin-high-resolution-logo.png');" role="img"
+                                    aria-label="Sample 3"></div>
+                                <div class="sample-info">
+                                    <div class="sample-top">
+                                        <div class="eyebrow">Catalog</div>
+                                        <h3 class="sample-title">Stabia Skincare logo</h3>
+                                    </div>
+                                    <div class="sample-bottom">
+                                        <p class="sample-text">Product photography, layout and print-ready catalogs
+                                            designed to
+                                            improve readability and conversions.</p>
+                                        <button type="button" class="btn btn-outline-primary mt-3"
+                                            data-bs-toggle="modal" data-bs-target="#modalProject9">View Project</button>
+                                    </div>
+                                </div>
+                            </article>
+
+                        </div>
+
+
+                    </div>
+                </div>
+                <!-- <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                    data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button> -->
+            </div>
+
+            <!-- Mobile carousel (shown on small screens) -->
+            <div id="wsCarousel" class="carousel slide d-lg-none mt-3" data-bs-ride="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item active">
+                        <div class="slide-card">
+                            <div class="slide-media"
+                                style="background-image:url('img/deep.png'); height: 48vh; background-size:cover; background-position:center;">
+                            </div>
+                            <div class="p-3 bg-white">
+                                <div class="eyebrow">Featured Project</div>
+                                <h3 class="sample-title">Bold Poster Campaign</h3>
+                                <p class="sample-text">A large-format poster and banner campaign using vibrant color and
+                                    bold typography to boost event visibility and brand recognition.</p>
+                                <button type="button" class="btn btn-outline-primary mt-2" data-bs-toggle="modal"
+                                    data-bs-target="#modalProject1">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="slide-card">
+                            <div class="slide-media"
+                                style="background-image:url('img/SKINCARE (3).png'); height: 48vh; background-size:cover; background-position:center;">
+                            </div>
+                            <div class="p-3 bg-white">
+                                <div class="eyebrow">Branding</div>
+                                <h3 class="sample-title">Local Business Identity</h3>
+                                <p class="sample-text">Full brand identity system including logos, stationery, and print
+                                    templates for consistent visual presence.</p>
+                                <button type="button" class="btn btn-outline-primary mt-2" data-bs-toggle="modal"
+                                    data-bs-target="#modalProject2">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <div class="slide-card">
+                            <div class="slide-media"
+                                style="background-image:url('img/MENU.png'); height: 48vh; background-size:cover; background-position:center;">
+                            </div>
+                            <div class="p-3 bg-white">
+                                <div class="eyebrow">Catalog</div>
+                                <h3 class="sample-title">Product Catalog</h3>
+                                <p class="sample-text">Product photography, layout and print-ready catalogs designed to
+                                    improve readability and conversions.</p>
+                                <button type="button" class="btn btn-outline-primary mt-2" data-bs-toggle="modal"
+                                    data-bs-target="#modalProject3">View Project</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control-prev" type="button" data-bs-target="#wsCarousel" data-bs-slide="prev">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+                <button class="carousel-control-next" type="button" data-bs-target="#wsCarousel" data-bs-slide="next">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Project modals -->
+
+    <div class="modal fade project-modal" id="modalProject1" tabindex="-1" aria-labelledby="modalProject1Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/deep.png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+                                alt="Bold Poster Campaign" class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject1Label" class="sample-title">Bold Poster Campaign</h3>
+                            <p class="sample-text">A large-format poster and banner campaign using vibrant color and
+                                bold typography to boost event visibility and brand recognition.</p>
+                            <p><strong>Role:</strong> Designer<br><strong>Tools:</strong> Canva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade project-modal" id="modalProject2" tabindex="-1" aria-labelledby="modalProject2Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/SKINCARE (3).png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs="
+                                alt="Local Business Identity" class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject2Label" class="sample-title">Local Business Identity</h3>
+                            <p class="sample-text">Full brand identity system including logos, stationery, and print
+                                templates for consistent visual presence.</p>
+                            <p><strong>Role:</strong> Branding & Identity<br><strong>Tools:</strong> Illustrator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade project-modal" id="modalProject3" tabindex="-1" aria-labelledby="modalProject3Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/MENU.png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Product Catalog"
+                                class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject3Label" class="sample-title">Product Catalog</h3>
+                            <p class="sample-text">Product photography, layout and print-ready catalogs designed to
+                                improve readability and conversions.</p>
+                            <p><strong>Role:</strong> Layout & Production<br><strong>Tools:</strong> Canva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade project-modal" id="modalProject4" tabindex="-1" aria-labelledby="modalProject4Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/PORSCHE.png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Product Catalog"
+                                class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject4Label" class="sample-title">PORSCHE 911 POSTER</h3>
+                            <p class="sample-text">A large-format poster and banner campaign using vibrant color and
+                                bold typography to boost event visibility and brand recognition.</p>
+                            <p><strong>Role:</strong> Layout & Production<br><strong>Tools:</strong> Illustrator</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade project-modal" id="modalProject5" tabindex="-1" aria-labelledby="modalProject5Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/Drift.png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Product Catalog"
+                                class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject5Label" class="sample-title">CREATING A CAFE VOUCHER</h3>
+                            <p class="sample-text">Full brand identity system including logos, stationery, and print
+                                templates for consistent visual presence.</p>
+                            <p><strong>Role:</strong> Layout & Production<br><strong>Tools:</strong> Canva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade project-modal" id="modalProject6" tabindex="-1" aria-labelledby="modalProject6Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/Peach and Brown Modern Business eBook Document.png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Product Catalog"
+                                class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject6Label" class="sample-title">YOUR MODERN,<br> E-BOOK TEMPLATE</h3>
+                            <p class="sample-text">Product photography, layout and print-ready catalogs designed to
+                                improve readability and conversions.</p>
+                            <p><strong>Role:</strong> Layout & Production<br><strong>Tools:</strong> Canva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade project-modal" id="modalProject7" tabindex="-1" aria-labelledby="modalProject7Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/SKINCARE (4).png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Product Catalog"
+                                class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject7Label" class="sample-title">FOOTWEAR POSTER</h3>
+                            <p class="sample-text">A large-format poster and banner campaign using vibrant color and
+                                bold typography to boost event visibility and brand recognition.</p>
+                            <p><strong>Role:</strong> Layout & Production<br><strong>Tools:</strong> Canva, Indesign</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade project-modal" id="modalProject8" tabindex="-1" aria-labelledby="modalProject8Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/Purple and Black Modern Graphic Designer Logo.png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Product Catalog"
+                                class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject8Label" class="sample-title">My Official logo </h3>
+                            <p class="sample-text">Full brand identity system including logos, stationery, and print
+                                templates for consistent visual presence.</p>
+                            <p><strong>Role:</strong> Brand Identity<br><strong>Tools:</strong> Canva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade project-modal" id="modalProject9" tabindex="-1" aria-labelledby="modalProject9Label"
+        aria-hidden="true">
+        <div class="modal-dialog modal-xl modal-dialog-centered">
+            <div class="modal-content bg-transparent border-0">
+                <div class="modal-body p-0">
+                    <div class="row g-0 shadow-lg rounded overflow-hidden">
+                        <div class="col-md-7 position-relative">
+                            <button type="button" class="btn-close position-absolute top-4 start-4"
+                                data-bs-dismiss="modal" aria-label="Close"></button>
+                            <img data-src="img/stabia-skin-high-resolution-logo.png"
+                                src="data:image/gif;base64,R0lGODlhAQABAAD/ACwAAAAAAQABAAACADs=" alt="Product Catalog"
+                                class="img-fluid w-100 h-100 object-cover lazy-img">
+                        </div>
+                        <div class="col-md-5 p-4 bg-white">
+                            <h3 id="modalProject9Label" class="sample-title">Stabia Skincare logo</h3>
+                            <p class="sample-text">Full brand identity system including logos, stationery, and print
+                                templates for consistent visual presence.</p>
+                            <p><strong>Role:</strong> Brand Identity<br><strong>Tools:</strong> Canva</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+        crossorigin="anonymous"></script>
+
+    <!-- Footer -->
+    <footer class="site-footer reveal" data-reveal-delay="320">
+        <div class="container py-5">
+            <div class="row align-items-start">
+                <div class="col-md-4 mb-4">
+                    <a class="footer-brand d-flex align-items-center gap-2" href="index.html"><span class="brand-mark"
+                            aria-hidden="true"></span><span class="brand-text">The Art Forma</span></a>
+                    <p class="footer-desc mt-3">Creative graphic design — posters, branding and print. I craft bold,
+                        usable visual systems that stand out.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links list-unstyled mt-3">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#resume">Skills</a></li>
+                        <li><a href="#work-samples">Work Samples</a></li>
+                        <li><a href="index.html">Home</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5>Contact</h5>
+                    <p class="mt-3 mb-1"><a href="mailto:curatedxclarity98@gmail.com">curatedxclarity98@gmail.com</a>
+                    </p>
+                    <p class="mb-2">Karachi, Pakistan</p>
+                    <div class="footer-social mt-2">
+                        <a href="https://instagram.com/theartforma" aria-label="Instagram" class="me-2" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                        <a href="https://behance.net/theartforma" aria-label="Behance" class="me-2" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-brands fa-behance" aria-hidden="true"></i></a>
+                        <a href="https://dribbble.com/theartforma" aria-label="Dribbble" class="me-2" target="_blank"
+                            rel="noopener noreferrer"><i class="fa-brands fa-dribbble" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex justify-content-between align-items-center mt-4 pt-4 border-top">
+                <small>&copy; 2025 The Art Forma. All rights reserved.</small>
+                <div>
+                    <button class="btn btn-sm btn-outline-light back-to-top" aria-label="Back to top"><i
+                            class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>

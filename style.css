@@ -1,0 +1,1291 @@
+
+@import url('https://fonts.cdnfonts.com/css/elora');
+
+@import url('https://fonts.cdnfonts.com/css/waiting-summer');
+
+                               
+
+
+
+/* landing-page */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.landing-page {
+    height: 100vh;
+    width: 100%;
+    background: #809076;
+}
+
+.landing-page div {
+    width: 50%;
+    height: 100%;
+}
+
+.landing-page .img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.landing-page .content {
+    padding: 80px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.landing-page .content h1 {
+    font-size: 70px;
+    margin: 10px 0;
+    font-family: 'Waiting Summer', sans-serif;
+    color: #f8d794;
+}
+
+
+.landing-page .content h4 {
+    font-size: 30px;
+    margin: 10px 0;
+    font-family: 'Elora', sans-serif;
+    color: #ffffff;
+    background-color: #284139;
+    padding: 0px 10px;
+}
+
+.landing-page .content p {
+    font-size: 20px;
+    margin: 20px 0;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.landing-page .content .btn {
+    padding: 15px 20px;
+    font-size: 20px;
+    background-color: #111a19;
+    border: none;
+    color: #f8d794;
+    font-family: 'Waiting Summer', sans-serif;
+    transition: 0.3s;
+}
+
+.landing-page .content .btn:hover {
+    background-color: #284139;
+    color: #ffffff;
+    text-decoration: none;
+}
+
+/* Responsive adjustments of landing page */
+@media (max-width: 992px) {
+    .landing-page {
+        flex-direction: column;
+        align-items: center;
+        height: auto;
+        padding: 40px 20px;
+    }
+
+    .landing-page div {
+        width: 100%;
+        height: auto;
+    }
+
+    .landing-page .img img {
+        width: 100%;
+        height: auto;
+        margin-top: 20px;
+    }
+
+    .landing-page .content {
+        padding: 40px 20px;
+        align-items: center;
+        text-align: center;
+    }
+
+    .landing-page .content h1 {
+        font-size: 48px;
+    }
+
+    .landing-page .content h4 {
+        font-size: 20px;
+    }
+
+    .landing-page .content p {
+        font-size: 16px;
+    }
+
+    .landing-page .content .btn {
+        font-size: 18px;
+        padding: 12px 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .landing-page .content {
+        padding: 20px;
+    }
+
+    .landing-page .content h1 {
+        font-size: 34px;
+    }
+
+    .landing-page .content h4 {
+        font-size: 18px;
+    }
+
+    .landing-page .content p {
+        font-size: 14px;
+    }
+
+    .landing-page .content .btn {
+        padding: 10px 14px;
+        font-size: 16px;
+    }
+}
+
+
+/* navbar */
+.navbar {
+    background-color: #284139 !important;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: #f8d794 !important;
+}
+
+.navbar .btn {
+    background-color: #111a19;
+    color: #f8d794 !important;
+    font-family: 'Waiting Summer', sans-serif;
+    transition: 0.3s;
+    border: none;
+}
+
+
+
+
+
+
+
+
+/* Responsive adjustments of navbar */
+.navbar-brand {
+    font-family: 'Waiting Summer', sans-serif;
+    font-size: 1.35rem;
+}
+
+.navbar .nav-link {
+    padding: .5rem 0.75rem;
+}
+
+@media (max-width: 576px) {
+    .navbar .nav-link {
+        padding: .625rem 1rem;
+        font-size: 15px;
+    }
+
+    /* Make the Back button expand in the collapsed menu for easy tapping */
+    .navbar .btn {
+        width: 100%;
+    }
+}
+
+/* Back button animation and interaction */
+.btn-back {
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.18s ease, box-shadow 0.18s ease;
+    border-radius: 4px;
+}
+
+.btn-back .back-icon {
+    display: inline-block;
+    margin-right: .5rem;
+    transition: transform 0.28s cubic-bezier(.22, .9, .34, 1);
+}
+
+.btn-back .fa-angle-left {
+    display: inline-block;
+    transform: translateX(-3px);
+    transition: transform 0.28s cubic-bezier(.22, .9, .34, 1);
+}
+
+.btn-back:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(16, 30, 16, 0.18);
+}
+
+.btn-back:hover .fa-angle-left {
+    transform: translateX(4px) rotate(0deg);
+}
+
+.btn-back:active {
+    transform: translateY(-1px) scale(.995);
+}
+
+.btn-back:focus {
+    outline: none !important;
+    box-shadow: 0 0 0 4px rgba(40, 65, 57, 0.12);
+}
+
+.btn-back::after {
+    content: '';
+    position: absolute;
+    inset: -2px;
+    border-radius: 4px;
+    transition: opacity .25s ease, transform .25s ease;
+    opacity: 0;
+}
+
+.btn-back:hover::after {
+    opacity: 1;
+    transform: scale(1.02);
+    box-shadow: 0 14px 30px rgba(40, 65, 57, 0.06);
+}
+
+@media (max-width: 576px) {
+    .btn-back {
+        width: 100%;
+        display: inline-block;
+        text-align: center;
+    }
+}
+
+/* Home page header styles */
+header {
+    /* Subtract the navbar height from the viewport height */
+    height: calc(100vh - var(--navbar-height, 56px));
+    /* Keep a reasonable minimum height on short viewports */
+    min-height: 60vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    background: transparent;
+}
+
+header .header-content,
+header .header-style {
+    width: 50%;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+header .header-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 60px;
+}
+
+header .header-content h1 {
+    font-family: 'Waiting Summer', sans-serif;
+    font-size: 64px;
+    margin: 0 0 16px;
+    color: #111a19;
+}
+
+header .header-content p {
+    font-family: 'Elora', sans-serif;
+    font-size: 50px;
+    color: #284139;
+    max-width: 560px;
+    line-height: 1.6;
+}
+
+
+
+/* If you want the right column to have a background/image */
+header .header-style {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .header-style .decor {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+/* Basic shape styles */
+.shape {
+    position: absolute;
+    will-change: transform, opacity;
+    filter: drop-shadow(0 10px 18px rgba(13, 24, 16, 0.18));
+}
+
+/* Spherical blob with subtle 3D shading */
+.shape.sphere {
+    width: 150px;
+    height: 150px;
+    left: 8%;
+    top: 12%;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #f8f0c9 0%, #f0d186 18%, #8fc794 60%);
+    transform: translateZ(0);
+    animation: float 6s ease-in-out infinite;
+}
+
+/* Squared 'cube-like' element that uses rotate to feel 3D */
+.shape.cube {
+    width: 120px;
+    height: 120px;
+    left: 56%;
+    top: 8%;
+    border-radius: 12px;
+    background: linear-gradient(145deg, #e6f5e6, #8bbf8b);
+    transform: rotateX(22deg) rotateY(26deg) rotateZ(8deg);
+    box-shadow: inset -8px -8px 18px rgba(0, 0, 0, 0.06);
+    animation: float 7.2s ease-in-out infinite reverse;
+}
+
+/* Hollow ring to add depth */
+.shape.ring {
+    width: 220px;
+    height: 220px;
+    left: 36%;
+    top: 44%;
+    border-radius: 50%;
+    border: 8px solid rgba(255, 255, 255, 0.06);
+    background: transparent;
+    transform: rotate(0deg);
+    animation: slow-spin 18s linear infinite;
+}
+
+/* Leaf svg styling */
+.leaf {
+    position: absolute;
+    width: 180px;
+    height: auto;
+    right: 6%;
+    bottom: 10%;
+    transform: rotate(-10deg);
+    filter: drop-shadow(0 8px 14px rgba(24, 56, 28, 0.25));
+    animation: bob 6s ease-in-out infinite;
+}
+
+/* Keyframes for subtle motion */
+@keyframes float {
+    0% {
+        transform: translateY(0) translateZ(0);
+    }
+
+    50% {
+        transform: translateY(-18px) translateZ(6px);
+    }
+
+    100% {
+        transform: translateY(0) translateZ(0);
+    }
+}
+
+@keyframes slow-spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes bob {
+    0% {
+        transform: translateY(0) rotate(-10deg);
+    }
+
+    50% {
+        transform: translateY(-12px) rotate(-6deg);
+    }
+
+    100% {
+        transform: translateY(0) rotate(-10deg);
+    }
+}
+
+/* Responsive: simplify or hide heavy decorations on small screens */
+@media (max-width: 768px) {
+
+    .shape.sphere,
+    .shape.cube,
+    .shape.ring {
+        display: none;
+    }
+
+    .leaf {
+        width: 120px;
+        right: 4%;
+        bottom: 6%;
+    }
+}
+
+@media (max-width: 420px) {
+    .leaf {
+        width: 92px;
+        right: 3%;
+        bottom: 4%;
+    }
+}
+
+/* Portrait placeholder styles */
+.header-style .portrait-wrap {
+    position: absolute;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 320px;
+    height: 320px;
+    border-radius: 50%;
+    overflow: hidden;
+    background: linear-gradient(135deg, #ffffff, #f3f3f3);
+    box-shadow: 0 18px 40px rgba(12, 22, 12, 0.25);
+    z-index: 12;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 6px solid rgba(255, 255, 255, 0.06);
+
+}
+
+.header-style .portrait {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .35s ease, box-shadow .25s ease;
+    background-color: #284139;
+}
+
+.header-style .portrait-wrap:hover .portrait {
+    transform: scale(1.04) rotate(-1deg);
+    box-shadow: 0 30px 60px rgba(12, 22, 12, 0.28);
+}
+
+/* Responsive portrait sizing */
+@media (max-width: 768px) {
+    .header-style .portrait-wrap {
+        right: 6%;
+        width: 220px;
+        height: 220px;
+    }
+}
+
+@media (max-width: 420px) {
+
+    /* Stack header content and make portrait inline */
+    header {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .header-style .portrait-wrap {
+        position: static;
+        transform: none;
+        width: 140px;
+        height: 140px;
+        margin: 16px auto 0;
+        border-radius: 12px;
+    }
+}
+
+/* Small screens: stack header and adjust sizes */
+@media (max-width: 576px) {
+    header {
+        height: auto;
+        min-height: auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 40px 16px;
+    }
+
+    header .header-content,
+    header .header-style {
+        width: 100%;
+        height: auto;
+    }
+
+    header .header-content {
+        align-items: center;
+        text-align: center;
+        padding: 24px 12px;
+    }
+
+    header .header-content h1 {
+        font-size: 36px;
+        margin-bottom: 12px;
+    }
+
+    header .header-content p {
+        font-size: 16px;
+        max-width: 90%;
+    }
+
+    .header-style .decor { display: none; }
+
+    .header-style .portrait-wrap {
+        position: static;
+        transform: none;
+        width: 160px;
+        height: 160px;
+        margin: 18px auto 0;
+        border-radius: 12px;
+    }
+
+    .accent-shape { display: none; }
+}
+
+/* About layout inspired by the attached design */
+.about-layout {
+    background: #f6f6f4;
+    /* subtle off-white */
+    color: #18341f;
+    position: relative;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Sidebar with gold bar */
+.about-sidebar {
+    background: linear-gradient(180deg, #f8d794 0%, #f2bf5f 100%);
+    min-height: 360px;
+    padding-top: 28px;
+    padding-bottom: 28px;
+}
+
+.about-sidebar .portrait-sm {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 5px solid rgba(40, 65, 57, 0.06);
+    box-shadow: 0 8px 18px rgba(12, 22, 12, 0.08);
+}
+
+.about-sidebar .portrait-sm-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.about-sidebar .sidebar-nav {
+    margin-top: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.about-sidebar .sidebar-nav a {
+    color: #284139;
+    text-decoration: none;
+    font-weight: 700;
+    letter-spacing: .6px;
+    padding: 6px 12px;
+    display: block;
+    font-size: 13px;
+}
+
+.about-sidebar .sidebar-nav a.active {
+    background: rgba(40, 65, 57, 0.06);
+    border-radius: 8px;
+}
+
+/* Main area */
+.about-main {
+    padding-left: 48px;
+    padding-right: 48px;
+    text-align: center;
+}
+
+.about-label {
+    font-family: 'Waiting Summer', sans-serif;
+    display: inline-block;
+    border: 2px dashed rgba(40, 65, 57, 0.06);
+    padding: 16px 32px;
+    font-size: 48px;
+    color: #284139;
+    letter-spacing: 4px;
+    margin: 0 auto 12px;
+}
+
+.intro-heading {
+    font-size: 30px;
+    margin-top: 20px;
+    font-family: 'Waiting Summer', sans-serif;
+    color: #0b2a17;
+    text-align: center;
+}
+
+.intro-heading .name {
+    color: #284139;
+    font-weight: 800;
+}
+
+/* Larger and more readable about paragraph */
+.about-lead {
+    font-family: sans-serif;
+    color: #314f38;
+    font-size: 20px;
+    line-height: 1.9;
+    margin: 16px auto 0;
+    max-width: 820px;
+    text-align: center;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 24px auto 0;
+    max-width: 900px;
+}
+
+.stat-box {
+    background: #111a19;
+    color: #f8d794;
+    padding: 26px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 12px 34px rgba(16, 30, 16, 0.12);
+}
+
+
+
+.stat-box {
+    background: #111a19;
+    color: #f8d794;
+    padding: 22px;
+    border-radius: 6px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(16, 30, 16, 0.12);
+}
+
+.stat-num {
+    font-family: 'Waiting Summer', sans-serif;
+    font-size: 30px;
+}
+
+.stat-desc {
+    font-family: sans-serif;
+    font-size: 20px;
+    opacity: 0.9;
+    margin-top: 6px;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+    .about-main {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    .about-sidebar {
+        min-height: 320px;
+    }
+
+    .about-label {
+        font-size: 36px;
+    }
+}
+
+/* Header stacking on medium screens */
+@media (max-width: 992px) {
+    header {
+        height: auto;
+        min-height: auto;
+        flex-direction: column;
+        align-items: center;
+        padding: 32px 20px;
+    }
+
+    header .header-content,
+    header .header-style {
+        width: 100%;
+        height: auto;
+    }
+
+    header .header-content {
+        align-items: center;
+        text-align: center;
+        padding: 28px 16px;
+    }
+
+    header .header-content h1 { font-size: 48px; }
+    header .header-content p { font-size: 20px; max-width: 720px; }
+    header .header-style .decor { display: none; }
+    .accent-shape { display: none; }
+}
+
+@media (max-width: 768px) {
+    .about-layout .row {
+        flex-direction: column;
+    }
+
+    .about-sidebar {
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        gap: 18px;
+        padding: 18px 12px;
+    }
+
+    .about-sidebar .sidebar-nav {
+        flex-direction: row;
+        gap: 12px;
+    }
+
+    .about-sidebar .sidebar-nav a {
+        padding: 6px 8px;
+        font-size: 12px;
+    }
+
+    .about-main {
+        padding: 18px;
+    }
+
+    .about-toolbar {
+        display: none;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 420px) {
+    .stats-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .about-label {
+        font-size: 26px;
+        padding: 10px 16px;
+    }
+}
+
+
+/* skills-section */
+.skills-section {
+    background: #111a19;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.skills-section h2 {
+    font-family: 'Waiting Summer', sans-serif;
+    color: #f8d794;
+    font-size: 48px;
+    margin-bottom: 30px;
+}
+
+.box1 {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background-color: #284139;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(16, 30, 16, 0.2);
+    margin: 20px;
+}
+
+.card .card-title {
+    color: #f8d794;
+    font-family: 'Waiting Summer', sans-serif;
+}
+
+.card .card-text {
+    color: #e6e6e6;
+}
+
+.card img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+/* Work samples - three large cards in a row; each card is split (image big / text small) */
+.work-sample-section {
+    background: linear-gradient(180deg, rgba(128, 144, 118, 0.02), rgba(248, 215, 148, 0.01));
+    color: #18341f;
+}
+
+.ws-title {
+    font-family: 'Waiting Summer', sans-serif;
+    color: #284139;
+    font-size: 44px;
+    margin-bottom: 28px;
+    position: relative;
+}
+
+.ws-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #bde9b1, #f8d794);
+    margin: 12px auto 0;
+    border-radius: 4px;
+    opacity: .9;
+    transform-origin: left center;
+    transition: transform .46s cubic-bezier(.2, .9, .2, 1), opacity .46s ease;
+    transform: scaleX(0);
+}
+
+.ws-title.reveal--visible::after {
+    transform: scaleX(1);
+    opacity: 1;
+}
+
+.work-sample-grid {
+    display: flex;
+    gap: 30px;
+}
+
+.sample-card {
+    flex: 1 1 0;
+    display: flex;
+    height: 90vh;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 20px 50px rgba(16, 30, 16, 0.12);
+    background: #fff;
+    transition: transform .28s ease, box-shadow .28s ease;
+}
+
+.sample-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 28px 60px rgba(16, 30, 16, 0.18);
+}
+
+/* Only reverse layout for the static grid; keep carousel cards consistent */
+.work-sample-grid .sample-card:nth-child(even) {
+    flex-direction: row-reverse;
+}
+
+/* Ensure carousel card layout is left-image, right-info */
+.carousel .sample-card {
+    flex-direction: row !important;
+}
+
+/* Styling for pill indicators inside work samples */
+.work-sample-section .carousel-indicators .btn {
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(40,65,57,0.12);
+    color: #284139;
+    background: transparent;
+}
+.work-sample-section .carousel-indicators .btn.active,
+.work-sample-section .carousel-indicators .btn:active {
+    background: #284139;
+    color: #fff;
+    border-color: #284139;
+}
+
+/* Disable reveal animation inside carousels to avoid layout shifts */
+#carouselExampleIndicators .reveal,
+#carouselExampleIndicators .work-sample-grid .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+    transition: none !important;
+}
+
+/* Make sure cards in carousel stretch to equal heights */
+.carousel .work-sample-grid { align-items: stretch; }
+.carousel .sample-card { display: flex; height: 64vh; }
+.carousel .sample-card .sample-media, .carousel .sample-card .sample-info { height: 100%; }
+
+@media (max-width: 1200px) {
+    .carousel .sample-card { height: 52vh; }
+}
+@media (max-width: 992px) {
+    .carousel .sample-card { height: auto; flex-direction: column; }
+    .carousel .sample-card .sample-media { height: 48vh; }
+}
+
+.sample-media {
+    flex: 2.2;
+    background-size: cover;
+    background-position: center;
+    min-width: 40%;
+}
+
+.sample-info {
+    flex: 1;
+    padding: 56px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+    background: linear-gradient(180deg, rgba(248, 215, 148, 0.06), rgba(128, 144, 118, 0.02));
+}
+
+.sample-info .eyebrow {
+    font-family: 'Elora', sans-serif;
+    color: #557055;
+    text-transform: uppercase;
+    letter-spacing: 1.6px;
+    margin-bottom: 8px;
+}
+
+.sample-title {
+    font-family: 'Waiting Summer', sans-serif;
+    font-size: 40px;
+    color: #284139;
+    margin-bottom: 12px;
+}
+
+.sample-text {
+    font-family: 'Elora', sans-serif;
+    font-size: 20px;
+    color: #314f38;
+    line-height: 1.8;
+}
+
+.sample-info .btn {
+    width: max-content;
+    border-color: rgba(40, 65, 57, 0.12);
+    color: #284139;
+}
+
+@media (max-width: 1200px) {
+    .sample-card { height: 74vh; }
+    .sample-media { flex: 0 0 52vh; min-width: 100%; }
+    .sample-info { padding: 40px; }
+    .work-sample-grid { gap: 18px; }
+} 
+
+@media (max-width: 992px) {
+    .work-sample-grid { flex-direction: column; gap: 18px; }
+
+    .sample-card { flex-direction: column; height: auto; min-height: 68vh; }
+
+    .sample-media { height: 48vh; min-width: auto; flex: 0 0 48vh; }
+
+    .sample-info { padding: 28px; }
+
+    /* Header stacking & performance tweaks on tablets */
+    header { padding: 24px 0; }
+    header .header-style { display: block; }
+    header .header-style .decor { display: none; }
+    .header-style .portrait-wrap { position: static; transform: none; width: 220px; height: 220px; margin: 16px auto; border-radius: 12px; }
+    .header-content { text-align: center; }
+    .accent-shape { display: none; }
+} 
+
+@media (max-width: 576px) {
+    .ws-title { font-size: 30px; }
+    .sample-title { font-size: 28px; }
+    .sample-text { font-size: 18px; }
+    .sample-info { padding: 18px; }
+
+    /* Carousel: slightly shorter slides on small phones */
+    .slide-media { height: 36vh !important; }
+
+    /* Portrait smaller and compact */
+    .header-style .portrait-wrap { width: 140px; height: 140px; border-radius: 12px; }
+    header .header-content h1 { font-size: 36px; }
+    header .header-content p { font-size: 13px; }
+    .accent-shape { display: none; }
+}
+
+/* Footer */
+.site-footer {
+    background: linear-gradient(180deg, #18341f 0%, #0f2017 100%);
+    color: #eaf7ea;
+    font-size: 18px;
+    font-family: sans-serif;
+}
+
+.site-footer a {
+    color: #eaf7ea;
+    text-decoration: none;
+    transition: color .18s ease, transform .18s ease;
+}
+
+.site-footer .container {
+    max-width: 1150px;
+}
+
+.site-footer .brand-mark {
+    width: 44px;
+    height: 44px;
+    background: linear-gradient(180deg, #bde9b1, #5aa061);
+    border-radius: 8px;
+    display: inline-block;
+    box-shadow: 0 6px 18px rgba(40, 65, 57, 0.25);
+}
+
+.site-footer .brand-text {
+    font-family: 'Waiting Summer', sans-serif;
+    font-size: 22px;
+    color: #f8d794;
+}
+
+.site-footer h5 {
+    color: #f8d794;
+    font-family: 'Waiting Summer', sans-serif;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.footer-desc {
+    max-width: 360px;
+    opacity: 0.95;
+    line-height: 1.6;
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+.footer-links li {
+    margin-bottom: 8px;
+}
+
+.footer-links a {
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+.footer-links a:hover,
+.footer-links a:focus {
+    color: #f8d794;
+}
+
+.footer-social a {
+    color: #eaf7ea;
+    font-size: 20px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    transition: transform .18s, background .18s;
+    
+}
+
+.footer-social a:hover {
+    background: rgba(248, 215, 148, 0.08);
+    color: #f8d794;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.04);
+    padding-top: 18px;
+    color: rgba(234, 247, 234, 0.85);
+}
+
+.footer-bottom small {
+    font-size: 20px;
+    font-family: sans-serif;
+}
+
+.back-to-top {
+    border-color: rgba(255, 255, 255, 0.12);
+    color: #fff;
+}
+
+.site-footer a:focus,
+.site-footer .back-to-top:focus {
+    outline: 3px solid rgba(248, 215, 148, 0.15);
+    outline-offset: 2px;
+}
+
+@media (max-width: 576px) {
+    .site-footer .row {
+        gap: 20px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .site-footer .brand-text {
+        font-size: 20px;
+    }
+
+    .site-footer h5 {
+        font-size: 18px;
+    }
+
+    .footer-desc {
+        font-size: 16px;
+    }
+}
+
+/* Scroll reveal and decorative styles */
+.reveal {
+    opacity: 0;
+    transform: translateY(18px) scale(.995);
+    transition: opacity .68s cubic-bezier(.2, .9, .2, 1), transform .68s cubic-bezier(.2, .9, .2, 1);
+    will-change: opacity, transform;
+}
+
+.reveal--visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* Make header-style relative so accent can position */
+.header-style {
+    position: relative;
+}
+
+.header-style .accent-shape {
+    position: absolute;
+    left: 8%;
+    top: 12%;
+    width: 88px;
+    height: 88px;
+    background: linear-gradient(180deg, #bde9b1, #5aa061);
+    border-radius: 14px;
+    transform: rotate(16deg);
+    box-shadow: 0 18px 40px rgba(16, 30, 16, 0.12);
+    opacity: .95;
+    animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(16deg);
+    }
+
+    50% {
+        transform: translateY(-8px) rotate(16deg);
+    }
+
+    100% {
+        transform: translateY(0) rotate(16deg);
+    }
+}
+
+/* Sample card image overlay & hover polish */
+.sample-media {
+    position: relative;
+    overflow: hidden;
+}
+
+.sample-media::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(10, 20, 10, 0.04), rgba(10, 20, 10, 0.06));
+    opacity: 0;
+    transform: translateY(6px);
+    transition: opacity .22s ease, transform .28s ease;
+}
+
+.sample-card:hover .sample-media::after {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.sample-card:hover .sample-media {
+    transform: scale(1.02);
+    transition: transform .28s ease;
+}
+
+/* Slight pop for social icons on reveal */
+.footer-social a.reveal--visible {
+    transform: translateY(0);
+}
+
+/* Modal paragraph larger already handled, ensure reveal inside modal doesn't animate awkwardly */
+.project-modal .reveal {
+    transform: none;
+    opacity: 1;
+    transition: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .reveal,
+    .sample-media::after,
+    .header-style .accent-shape {
+        transition: none !important;
+        animation: none !important;
+        transform: none !important;
+    }
+}
+
+/* Project modal styles */
+.project-modal .modal-dialog {
+    max-width: 1100px;
+}
+
+.project-modal .modal-content {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.project-modal .object-cover {
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-modal img.lazy-img { opacity: 0; transition: opacity .36s ease; }
+.project-modal img.lazy-img.loaded { opacity: 1; }
+
+.project-modal .sample-title {
+    margin-top: 6px;
+}
+
+.project-modal p {
+    font-size: 20px;
+}
+
+.project-modal .sample-text {
+    font-size: 20px;
+}
+
+.project-modal .btn-close {
+    background: rgba(0, 0, 0, 0.5);
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    border: none;
+    color: #fff;
+}
+
+/* Mobile carousel card */
+.slide-card { border-radius: 12px; overflow: hidden; box-shadow: 0 18px 44px rgba(16,30,16,0.08); background:#fff; }
+.slide-media { background-size: cover; background-position: center; }
+.slide-card .eyebrow { padding-top:4px; color:#557055; text-transform:uppercase; letter-spacing:1.4px; font-family:'Elora',sans-serif; }
+.slide-card h3 { font-family: 'Waiting Summer',sans-serif; font-size:32px; color:#284139; }
+.slide-card p { font-size:18px; }
+
+@media (max-width: 576px) {
+    .project-modal .modal-dialog {
+        max-width: 95%;
+    }
+
+    .project-modal .col-md-7 {
+        height: 40vh;
+    }
+
+    .project-modal .col-md-5 {
+        padding: 18px;
+    }
+}
